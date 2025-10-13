@@ -13,10 +13,10 @@ So, I built a Python scraper with daily refresh, cleaned and shaped it in Power 
 💡 *"In the daily price war for consumer attention, are we leading, matching, or chasing?"* 💡
 
 I broke it down into four angles:  
-# • How is it shaped across price points and brands?  
-# • Which technical specs dominate the shelf?  
-# • What do ratings reveal?  
-# • Where are the deepest discounts and are they worth it?  
+**• How is it shaped across price points and brands?  
+**• Which technical specs dominate the shelf?  
+**• What do ratings reveal?  
+**• Where are the deepest discounts and are they worth it?  
 
 ---
 
