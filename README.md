@@ -1,22 +1,22 @@
 # Summary (Updated Daily)
 
-**View the Dashboard:** [Power BI Link]([https://app.powerbi.com/view?r=YOUR-LINK-HERE](https://app.powerbi.com/view?r=eyJrIjoiOWM1YzhiOTYtYjUwMS00ZWY4LThjMTItMGViNjc2OTkxYzcwIiwidCI6Ijc4NGU5YWE4LWI4ZjQtNGFhOS1iMTgzLTE5ODExNjE5YjllZSJ9))
+**View the Dashboard:** [Power BI Link]([https://app.powerbi.com/view?r=YOUR-LINK-HERE](https://app.powerbi.com/view?r=eyJrIjoiOWM1YzhiOTYtYjUwMS00ZWY4LThjMTItMGViNjc2OTkxYzcwIiwidCI6Ijc4NGU5YWE4LWI4ZjQtNGFhOS1iMTgzLTE5ODExNjE5YjllZSJ9)
 
 ---
 
 Markets don’t stand still and neither should the data.
 
-Working in [your industry/company], I saw how critical it is to understand the market—not just for launching the right products, but for timing promotions and clearing aging stock. These are daily problems.
+Working on this assignement, I saw how critical it is to understand the market—not just for launching the right products, but for timing promotions and clearing aging stock. These are daily problems.
 
 So, I built a Python scraper with daily refresh, cleaned and shaped it in Power Query, and modeled it in Power BI to answer one question:
 
 💡 *"In the daily price war for consumer attention, are we leading, matching, or chasing?"* 💡
 
 I broke it down into four angles:  
-• How is it shaped across price points and brands?  
-• Which technical specs dominate the shelf?  
-• What do ratings reveal?  
-• Where are the deepest discounts and are they worth it?  
+### • How is it shaped across price points and brands?  
+### • Which technical specs dominate the shelf?  
+### • What do ratings reveal?  
+### • Where are the deepest discounts and are they worth it?  
 
 ---
 
