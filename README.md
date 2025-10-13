@@ -10,13 +10,13 @@ Working on this assignement, I saw how critical it is to understand the market�
 
 So, I built a Python scraper with daily refresh, cleaned and shaped it in Power Query, and modeled it in Power BI to answer one question:
 
-💡 *"In the daily price war for consumer attention, are we leading, matching, or chasing?"* 💡
+*"In the daily price war for consumer attention, are we leading, matching, or chasing?"* 
 
 I broke it down into four angles:  
-**• How is it shaped across price points and brands?  
-**• Which technical specs dominate the shelf?  
-**• What do ratings reveal?  
-**• Where are the deepest discounts and are they worth it?  
+- **How is it shaped across price points and brands?**  
+- **Which technical specs dominate the shelf?**  
+- **What do ratings reveal?**  
+- **Where are the deepest discounts and are they worth it?**  
 
 ---
 
