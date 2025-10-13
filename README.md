@@ -1,4 +1,8 @@
-# Summary (Updated Daily)
+# Laptop Market Report Dashboard Project - UCADS
+
+---
+
+## Summary (Updated Daily)
 
 **View the Dashboard:** [Here](https://app.powerbi.com/view?r=eyJrIjoiOWM1YzhiOTYtYjUwMS00ZWY4LThjMTItMGViNjc2OTkxYzcwIiwidCI6Ijc4NGU5YWE4LWI4ZjQtNGFhOS1iMTgzLTE5ODExNjE5YjllZSJ9)
 
@@ -35,13 +39,13 @@ Specs are converging on mobility and efficiency as the sweet spot (most common f
 
 ## Key Features
 
-### Pricing Landscape — *JB Hifi_Pricing*  
+### Pricing Landscape — *Hifi_Pricing*  
 Tracks the full SKU and median prices across laptop categories (Standard, Lightweight, Performance, Gaming). Identifies top/bottom priced products, brand price trends, and SKU concentration. Helps buyers and stakeholders benchmark pricing range and market spread.
 
-### Spec Dominance — *JB Hifi_Specs*  
+### Spec Dominance — * Hifi_Specs*  
 Highlights dominant hardware specs: RAM tiers, SSD sizes, GPU/Processor popularity. Plots how these specs influence both price and market presence. Shows if premium specs (e.g. Apple M3, 2TB SSD) truly command higher prices.
 
-### Rating Momentum — *JB Hifi_Rating*  
+### Rating Momentum — *Hifi_Rating*  
 Analyzes customer feedback across brands. Bubble quadrant compares median price vs. rating vs. brand presence. Tracks rating trends and model popularity shifts over time.
 
 ### On-Sale Insights — *JB Hifi_Sale*  
